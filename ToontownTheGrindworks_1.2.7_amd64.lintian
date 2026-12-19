@@ -1,0 +1,21 @@
+E: ToontownTheGrindworks: bad-package-name
+E: ToontownTheGrindworks: control-file-has-bad-permissions 0755 != 0644 [md5sums]
+E: ToontownTheGrindworks: dir-or-file-in-opt [opt/games/ToontownTheGrindworks/ToontownTheGrindworks.pck]
+E: ToontownTheGrindworks: dir-or-file-in-opt [opt/games/ToontownTheGrindworks/ToontownTheGrindworks.x86_64]
+E: ToontownTheGrindworks: dir-or-file-in-opt [opt/games/ToontownTheGrindworks/]
+E: ToontownTheGrindworks: dir-or-file-in-opt [opt/games/]
+E: ToontownTheGrindworks: embedded-library freetype [opt/games/ToontownTheGrindworks/ToontownTheGrindworks.x86_64]
+E: ToontownTheGrindworks: embedded-library libjpeg [opt/games/ToontownTheGrindworks/ToontownTheGrindworks.x86_64]
+E: ToontownTheGrindworks: embedded-library libjsoncpp [opt/games/ToontownTheGrindworks/ToontownTheGrindworks.x86_64]
+E: ToontownTheGrindworks: executable-desktop-file 0755 [usr/share/applications/Toontown_The_Grindworks.desktop]
+E: ToontownTheGrindworks: malformed-contact Maintainer ToontownGrindworks <
+E: ToontownTheGrindworks: no-changelog usr/share/doc/ToontownTheGrindworks/changelog.gz (native package)
+E: ToontownTheGrindworks: no-copyright-file
+E: ToontownTheGrindworks: package-not-lowercase
+W: ToontownTheGrindworks: desktop-entry-contains-unknown-key path [usr/share/applications/Toontown_The_Grindworks.desktop:12]
+W: ToontownTheGrindworks: executable-not-elf-or-script [opt/games/ToontownTheGrindworks/ToontownTheGrindworks.pck]
+W: ToontownTheGrindworks: executable-not-elf-or-script [usr/share/applications/Toontown_The_Grindworks.desktop]
+W: ToontownTheGrindworks: executable-not-elf-or-script [usr/share/pixmaps/ToontownTheGrindworks.png]
+W: ToontownTheGrindworks: extended-description-line-too-long line 1
+W: ToontownTheGrindworks: hardening-no-pie [opt/games/ToontownTheGrindworks/ToontownTheGrindworks.x86_64]
+W: ToontownTheGrindworks: undeclared-elf-prerequisites (ld-linux-x86-64.so.2 libc.so.6 libdl.so.2 libm.so.6 libpthread.so.0 librt.so.1) [opt/games/ToontownTheGrindworks/ToontownTheGrindworks.x86_64]

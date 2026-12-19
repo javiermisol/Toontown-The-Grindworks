@@ -1,0 +1,9 @@
+Package: ToontownTheGrindworks
+Version: 1.2.7
+Maintainer: ToontownGrindworks <[]>
+Section: games
+Homepage: https://toontowngrindworks.com
+Architecture: amd64
+Priority: optional
+Description: Toontown The Grindworks
+ Toontown: The Grindworks is a new single-player Toontown roguelike! Play as some of Toontown's top Toons to take down Cogs Inc. from within!
