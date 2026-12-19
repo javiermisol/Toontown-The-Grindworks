@@ -23,6 +23,13 @@ Disclaimer
 
 Enjoy!
 
+# This version is at: 
+</br>
+# Windows in Easy Installer. 
+</br>
+# Linux derivatives Debian/Ubuntu/LinuxMint.
+
+
 [ESP]
 
 Toontown: The Grindworks
