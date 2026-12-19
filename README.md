@@ -47,6 +47,8 @@ Exención de responsabilidad
 ¡Disfruta!
 
 
-##Esta version esta en:
-##Windows en instalador facil.
-##Linux derivados Debian/Ubuntu/LinuxMint.
+# Esta version esta en:
+</br>
+# Windows en instalador facil.
+</br>
+# Linux derivados Debian/Ubuntu/LinuxMint.
