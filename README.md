@@ -3,7 +3,7 @@
 
 ## [ENG]
 
-Toontown: The Grindworks
+### Toontown: The Grindworks
 
 This is a single-player game based on Disney's Toontown Online developed with the Godot Engine.
 Requirements
@@ -33,7 +33,7 @@ Enjoy!
 
 ## [ESP]
 
-Toontown: The Grindworks
+### Toontown: The Grindworks
 
 
 Este es un juego para un solo jugador basado en Toontown Online de Disney desarrollado con el Godot Engine.
