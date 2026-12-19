@@ -1,7 +1,7 @@
 
 ![Screenshot](https://raw.githubusercontent.com/javiermisol/Toontown-The-Grindworks/refs/heads/main/U8%2BeDu.png)
 
-[ENG]
+## [ENG]
 
 Toontown: The Grindworks
 
@@ -28,9 +28,10 @@ Enjoy!
 # Windows in Easy Installer. 
 </br>
 # Linux derivatives Debian/Ubuntu/LinuxMint.
+</b>
 
 
-[ESP]
+## [ESP]
 
 Toontown: The Grindworks
 
