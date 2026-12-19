@@ -45,3 +45,8 @@ Exención de responsabilidad
         Los activos de Toontown Online no están incluidos en la licencia.
 
 ¡Disfruta!
+
+
+##Esta version esta en:
+##Windows en instalador facil.
+##Linux derivados Debian/Ubuntu/LinuxMint.
